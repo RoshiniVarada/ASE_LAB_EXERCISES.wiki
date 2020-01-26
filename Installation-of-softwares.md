@@ -1,9 +1,11 @@
-                                         ADVANCED SOFTWARE ENGINEERING
-                                                  TUTORIAL -1
+                                          
+                                          ADVANCED SOFTWARE ENGINEERING
+
+                                                 LAB EXERCISE -1
  
 **Installation of softwares:**
 
-** GIT SHELL:**
+**GIT SHELL:**
 
 After the installation of GIT SHELL go into the path of the repository created. (into the master branch).
 ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC1.png)
@@ -32,7 +34,7 @@ After GIT cloning
  ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC8.png)
 
 Creation of new issue:
- ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC9.png)
+ ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/pic9.png)
 
 **Creately account:**
  
