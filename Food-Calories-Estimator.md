@@ -68,28 +68,28 @@ Bootstrap is used to create the responsive websites.
 
 ### Outputs/Results
 
-![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC31.png)
+![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial3_FoodCalories/Images/pic31.png)
  
                                                                        Login screen
- ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC32.png)
+ ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial3_FoodCalories/Images/pic32.png)
                                                                        Signup screen
 
- ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC33.png)
+![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial3_FoodCalories/Images/pic33.png)
                                                                        Validations for signup screen
 
-![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC34.png)
+![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial3_FoodCalories/Images/pic34.png)
  
                                       If the user is already registered but trying to signup again
 
- ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC35.png)
+![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial3_FoodCalories/Images/pic35.png)
                                                              Responsive design of login in screen
 
-  ![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial3/PIC36.png)
+![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial3_FoodCalories/Images/pic36.png)
                                                              Food Calories page responsive design 
                                                                   
 
 
-![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial1/PIC37.png)
+![](https://github.com/RoshiniVarada/ASE_LAB_EXERCISES/blob/master/Tutorial3_FoodCalories/Images/pic37.png)
 
 
                                                             Details of the food item entered
